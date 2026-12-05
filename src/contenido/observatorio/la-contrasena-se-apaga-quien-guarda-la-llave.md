@@ -95,6 +95,13 @@ Eso cambia el perfil profesional que necesitan las unidades. Hace falta menos po
 
 ## Hacia dónde camina la identidad digital
 
+<figure class="noticia-seguridad__figura">
+  <a href="/assets/img/observatorio/contrasena-llave/hitos-identidad-criptografia-acceso.png" aria-label="Ver el gráfico a tamaño completo">
+    <img src="/assets/img/observatorio/contrasena-llave/hitos-identidad-criptografia-acceso.png" alt="Cronología de 2024 a 2035 con hitos de acceso legítimo, identidad y autenticación, y criptografía postcuántica; destaca la coincidencia de plazos a finales de 2026." width="1344" height="776" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Tres calendarios se cruzan a finales de 2026: identidad digital, criptografía y acceso legítimo. Gráfico aportado por el autor. <a href="/assets/img/observatorio/contrasena-llave/hitos-identidad-criptografia-acceso.png">Ver a tamaño completo</a>.</figcaption>
+</figure>
+
 La identidad digital deja de ser algo que se sabe y pasa a ser algo que se demuestra. Tres movimientos, ya en marcha y con fechas, marcan el rumbo de la próxima década.
 
 El plazo de la cartera europea, el inicio de la transición postcuántica y la entrada en aplicación del reglamento de prueba electrónica coinciden en el segundo semestre de 2026.
@@ -136,6 +143,13 @@ En el ámbito de la Seguridad Nacional rige un cauce distinto. La Ley Orgánica 
 A España no le falta, por tanto, un título jurídico para intervenir. Le falta, cada vez más, capacidad técnica para ejecutarlo frente a un elemento seguro bien diseñado.
 
 ## Una intervención del Estado que no rompa la criptografía
+
+<figure class="noticia-seguridad__figura">
+  <a href="/assets/img/observatorio/contrasena-llave/acceso-selectivo-sistemico.png" aria-label="Ver el gráfico a tamaño completo">
+    <img src="/assets/img/observatorio/contrasena-llave/acceso-selectivo-sistemico.png" alt="Comparación entre acceso selectivo mediante análisis forense, registro remoto, requerimientos e infiltración, y medidas sistémicas como escaneo, custodia de claves y puertas traseras; incluye el límite del TEDH en Podchasov contra Rusia." width="1344" height="812" loading="lazy" decoding="async">
+  </a>
+  <figcaption>Vías de acceso a datos cifrados: alcance selectivo, medidas sistémicas y límite fijado por el TEDH. Gráfico aportado por el autor. <a href="/assets/img/observatorio/contrasena-llave/acceso-selectivo-sistemico.png">Ver a tamaño completo</a>.</figcaption>
+</figure>
 
 La salida viable es el acceso selectivo: un caso, un juez, un objetivo. El acceso sistémico, que crea una capacidad sobre todos los usuarios, choca con la doctrina del Tribunal Europeo de Derechos Humanos y con la propia lógica de la ciberseguridad.
 

@@ -1,5 +1,5 @@
 ---
-titulo: 'Quién firma nuestra identidad: el verdadero "escudo cuántico" de la banca'
+titulo: '¿Quién firma nuestra identidad?: el verdadero "escudo cuántico" de la banca'
 entrada: "La cartera europea promete sustituir copias del DNI y algunas contraseñas por credenciales verificables. La cuestión decisiva es si bancos, emisores y ciudadanos podrán reconstruir la confianza cuando una prueba criptográfica deje de ser fiable."
 descripcion: "Análisis sobre la transición poscuántica de la banca y la verificación de credenciales de la cartera europea de identidad digital."
 date: 2026-12-05

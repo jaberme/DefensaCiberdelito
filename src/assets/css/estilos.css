@@ -1105,6 +1105,35 @@ hr {
   margin-inline: auto;
 }
 
+/* --- Elección del adjunto en el caso de atribución ---------------------- */
+.prueba-adjunto {
+  margin-block: var(--e-5);
+  border-left: 3px solid var(--tinta-3);
+  background: var(--papel-2);
+}
+
+.prueba-adjunto details + details { border-top: 1px solid var(--linea); }
+
+.prueba-adjunto summary {
+  scroll-margin-block-start: 7rem;
+  padding: var(--e-4);
+  color: var(--azul-enlace);
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.prueba-adjunto summary:hover { text-decoration: underline; }
+
+.prueba-adjunto p {
+  margin: 0;
+  padding: 0 var(--e-4) var(--e-4);
+}
+
+@media print {
+  .prueba-adjunto details::details-content { content-visibility: visible; }
+}
+
 /* --- Audio en noticias -------------------------------------------------- */
 .audio {
   width: min(100%, 40rem);

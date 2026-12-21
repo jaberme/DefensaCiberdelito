@@ -1,5 +1,19 @@
 # Procedencia de los contenidos
 
+## Microsoft alerta sobre la seguridad de la IA y reclama una regulación urgente (11 de diciembre de 2026)
+
+La noticia
+`src/contenido/noticias/microsoft-seguridad-ia-regulacion-urgente.md` procede del documento
+`Torrecillas.docx`, facilitado por Francisco Torrecillas Gilabert. La edición para la web conserva
+el contenido y la voz del autor, adapta la jerarquía de encabezados y listas, y realiza correcciones
+ortotipográficas menores para facilitar la lectura. La atribución incluye su cargo de Networking &
+Communications Manager en Cosentino Group - Grupo Cosentino y su pertenencia al Seminario
+Permanente.
+
+La imagen de portada también fue facilitada junto con el texto. Se conserva su composición, se
+optimiza como JPEG para reducir el peso de descarga y se añade texto alternativo. Los enlaces al
+blog de Microsoft y al documento técnico *AI Safety Can't Wait* son los incluidos en el original.
+
 ## ¿Podría la inteligencia artificial romper la criptografía antes que la computación cuántica? (27 de noviembre de 2026)
 
 La noticia `src/contenido/noticias/ia-criptografia-computacion-cuantica.md` reproduce la

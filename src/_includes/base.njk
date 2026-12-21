@@ -22,10 +22,10 @@
   <meta property="og:title" content="{{ tituloPagina | escape }}">
   <meta property="og:description" content="{{ descripcionPagina }}">
   <meta property="og:url" content="{{ direccionCanonica }}">
-  <meta property="og:image" content="{{ sitio.url }}/assets/img/og-seminario.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Emblema y nombre del Seminario Permanente sobre fondo azul.">
+  <meta property="og:image" content="{{ sitio.url }}{{ imagenSocial.ruta or '/assets/img/og-seminario.jpg' }}">
+  <meta property="og:image:width" content="{{ imagenSocial.ancho or 1200 }}">
+  <meta property="og:image:height" content="{{ imagenSocial.alto or 630 }}">
+  <meta property="og:image:alt" content="{{ (imagenSocial.alt or 'Emblema y nombre del Seminario Permanente sobre fondo azul.') | escape }}">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">

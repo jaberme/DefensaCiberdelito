@@ -685,6 +685,15 @@ hr {
   font-size: var(--t-s);
 }
 
+.contribucion pre > .language-json {
+  display: block;
+  padding: var(--e-3);
+  background: var(--papel-2);
+  font-size: var(--t-s);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 /* --- Registro de ediciones y actividades -------------------------------- */
 .registro { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--tinta); }
 
